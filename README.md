@@ -14,7 +14,7 @@ This project uses a three-act framework for congressional staff. It starts with 
 
 | File | What it contains |
 | --- | --- |
-| [Presentation PDF] | Visuals comparing U.S. import reliance, supplier concentration, and the potential impact of a yttrium supply disruption. |
+| [Presentation PDF](Story6_Presentation_Revised.pdf) | Visuals comparing U.S. import reliance, supplier concentration, and the potential impact of a yttrium supply disruption. |
 | [Reference catalog PDF](Story6_Reference_Catalog.pdf) | Sources for all 50 minerals on the 2022 USGS list, with each named source country classified as an ally, competitor, or neutral party. |
 | [Source catalog CSV](Story6_Source_Catalog.csv) | Mineral-country records with source roles, references, and qualitative reliability judgments. |
 
